@@ -1,4 +1,4 @@
-__version__ = "0.2.0"
+__version__ = "0.3.0"
 
 from outbox_relay.publisher import publish_event
 from outbox_relay.relay import OutboxRelay, RelayBatchStats, compute_backoff
